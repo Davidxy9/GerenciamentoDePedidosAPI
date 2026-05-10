@@ -1,0 +1,267 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|c:\\users\\david\\source\\repos\\gerenciamentodepedidos\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|solutionrelative:controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|c:\\users\\david\\source\\repos\\gerenciamentodepedidos\\application\\dtos\\pedidodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|solutionrelative:application\\dtos\\pedidodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19A77AA0-0157-4193-B47B-089381D90679}|..\\GerenciamentoDePedidos.Tests\\GerenciamentoDePedidos.Tests.csproj|c:\\users\\david\\source\\repos\\gerenciamentodepedidos.tests\\base\\baseteste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|c:\\users\\david\\source\\repos\\gerenciamentodepedidos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|c:\\users\\david\\source\\repos\\gerenciamentodepedidos\\validators\\pedidovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|solutionrelative:validators\\pedidovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|c:\\users\\david\\source\\repos\\gerenciamentodepedidos\\infrastructure\\pedidodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|solutionrelative:infrastructure\\pedidodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|c:\\users\\david\\source\\repos\\gerenciamentodepedidos\\middlewares\\excecaomiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|solutionrelative:middlewares\\excecaomiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|c:\\users\\david\\source\\repos\\gerenciamentodepedidos\\domain\\enums\\statuspedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|solutionrelative:domain\\enums\\statuspedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|c:\\users\\david\\source\\repos\\gerenciamentodepedidos\\domain\\entities\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|solutionrelative:domain\\entities\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|c:\\users\\david\\source\\repos\\gerenciamentodepedidos\\domain\\entities\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|solutionrelative:domain\\entities\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|c:\\users\\david\\source\\repos\\gerenciamentodepedidos\\application\\services\\pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|solutionrelative:application\\services\\pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|c:\\users\\david\\source\\repos\\gerenciamentodepedidos\\application\\services\\ipedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|solutionrelative:application\\services\\ipedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|c:\\users\\david\\source\\repos\\gerenciamentodepedidos\\application\\mappings\\pedidoprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{648D60B1-FBB9-4AB8-9CF6-98FE6D36E4CA}|GerenciamentoDePedidos.csproj|solutionrelative:application\\mappings\\pedidoprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19A77AA0-0157-4193-B47B-089381D90679}|..\\GerenciamentoDePedidos.Tests\\GerenciamentoDePedidos.Tests.csproj|c:\\users\\david\\source\\repos\\gerenciamentodepedidos.tests\\services\\pedidoservicetestes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PedidoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Validators\\PedidoValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\PedidoValidator.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Validators\\PedidoValidator.cs",
+              "RelativeToolTip": "Validators\\PedidoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T19:25:52.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ExcecaoMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Middlewares\\ExcecaoMiddleware.cs",
+              "RelativeDocumentMoniker": "Middlewares\\ExcecaoMiddleware.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Middlewares\\ExcecaoMiddleware.cs",
+              "RelativeToolTip": "Middlewares\\ExcecaoMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T19:25:43.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PedidoDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Infrastructure\\PedidoDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\PedidoDbContext.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Infrastructure\\PedidoDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\PedidoDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T19:25:39.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StatusPedido.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Domain\\Enums\\StatusPedido.cs",
+              "RelativeDocumentMoniker": "Domain\\Enums\\StatusPedido.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Domain\\Enums\\StatusPedido.cs",
+              "RelativeToolTip": "Domain\\Enums\\StatusPedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T19:25:35.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Domain\\Entities\\Pedido.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Pedido.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Domain\\Entities\\Pedido.cs",
+              "RelativeToolTip": "Domain\\Entities\\Pedido.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T19:25:28.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ItemPedido.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Domain\\Entities\\ItemPedido.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\ItemPedido.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Domain\\Entities\\ItemPedido.cs",
+              "RelativeToolTip": "Domain\\Entities\\ItemPedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T19:25:20.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PedidosController.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Controllers\\PedidosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PedidosController.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Controllers\\PedidosController.cs",
+              "RelativeToolTip": "Controllers\\PedidosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T19:25:07.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PedidoService.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Application\\Services\\PedidoService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\PedidoService.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Application\\Services\\PedidoService.cs",
+              "RelativeToolTip": "Application\\Services\\PedidoService.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T19:25:02.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IPedidoService.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Application\\Services\\IPedidoService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\IPedidoService.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Application\\Services\\IPedidoService.cs",
+              "RelativeToolTip": "Application\\Services\\IPedidoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T19:25:00.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PedidoDtos.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Application\\DTOs\\PedidoDtos.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\PedidoDtos.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Application\\DTOs\\PedidoDtos.cs",
+              "RelativeToolTip": "Application\\DTOs\\PedidoDtos.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T19:24:51.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PedidoProfile.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Application\\Mappings\\PedidoProfile.cs",
+              "RelativeDocumentMoniker": "Application\\Mappings\\PedidoProfile.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Application\\Mappings\\PedidoProfile.cs",
+              "RelativeToolTip": "Application\\Mappings\\PedidoProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T19:24:56.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BaseTeste.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos.Tests\\Base\\BaseTeste.cs",
+              "RelativeDocumentMoniker": "..\\GerenciamentoDePedidos.Tests\\Base\\BaseTeste.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos.Tests\\Base\\BaseTeste.cs",
+              "RelativeToolTip": "..\\GerenciamentoDePedidos.Tests\\Base\\BaseTeste.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:52:14.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T12:25:22.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PedidoServiceTestes.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos.Tests\\Services\\PedidoServiceTestes.cs",
+              "RelativeDocumentMoniker": "..\\GerenciamentoDePedidos.Tests\\Services\\PedidoServiceTestes.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\GerenciamentoDePedidos.Tests\\Services\\PedidoServiceTestes.cs",
+              "RelativeToolTip": "..\\GerenciamentoDePedidos.Tests\\Services\\PedidoServiceTestes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T13:52:25.489Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
